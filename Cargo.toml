@@ -1,6 +1,11 @@
+[workspace]
+resolver = "3"
+members = ["ff_2025"]
+
 [package]
 name = "flipflop"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+ff_2025 = { path = "./ff_2025" }
