@@ -4,4 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+ff_core = { version = "0.1.0", path = "../ff_core" }
 itertools = "0.15.0"

@@ -1,0 +1,7 @@
+[package]
+name = "ff_2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ff_core = { version = "0.1.0", path = "../ff_core" }

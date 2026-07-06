@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["ff_2025"]
+members = ["ff_2025", "ff_2026", "ff_core"]
 
 [package]
 name = "flipflop"
@@ -9,4 +9,5 @@ edition = "2024"
 
 [dependencies]
 clap = { version = "4.6.1", features = ["derive"] }
-ff_2025 = { path = "./ff_2025" }
+ff_2025 = { version = "0.1.0", path = "ff_2025" }
+ff_2026 = { version = "0.1.0", path = "ff_2026" }

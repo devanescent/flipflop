@@ -108,8 +108,20 @@ checksum = "91622ff5e7162018101f2fea40d6ebf4a78bbe5a49736a2020649edf9693679e"
 name = "ff_2025"
 version = "0.1.0"
 dependencies = [
+ "ff_core",
  "itertools",
 ]
+
+[[package]]
+name = "ff_2026"
+version = "0.1.0"
+dependencies = [
+ "ff_core",
+]
+
+[[package]]
+name = "ff_core"
+version = "0.1.0"
 
 [[package]]
 name = "flipflop"
@@ -117,6 +129,7 @@ version = "0.1.0"
 dependencies = [
  "clap",
  "ff_2025",
+ "ff_2026",
 ]
 
 [[package]]

@@ -19,6 +19,7 @@ fn main() {
 
     let res = match args.year {
         2025 => ff_2025::solve(args.day, args.part, &input),
+        2026 => ff_2026::solve(args.day, args.part, &input),
            y => panic!("No solutions for year {}", y)
     };
     println!("{}", res);
