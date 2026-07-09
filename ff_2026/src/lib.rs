@@ -14,6 +14,9 @@ pub fn solve(day: u8, part: u8, input: &String) -> FFResult {
 		(3, 1) => day03::solve_part1(input),
 		(3, 2) => day03::solve_part2(input),
 		(3, 3) => day03::solve_part3(input),
+		(4, 1) => day04::solve_part1(input),
+		(4, 2) => day04::solve_part2(input),
+		(4, 3) => day04::solve_part3(input),
 		_ => panic!("Invalid value for day or part (day: {}, part: {})", day, part)
     }
 }
